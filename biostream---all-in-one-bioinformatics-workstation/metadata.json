@@ -1,0 +1,6 @@
+{
+  "name": "BioStream - All-in-One Bioinformatics Workstation",
+  "description": "Complete bioinformatics research platform with NCBI & EBI integration, genome browser, 3D molecular viewer, sequence tools, literature search, workflows, subscription plans, and admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
